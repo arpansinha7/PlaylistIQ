@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "",
   "main": "server.js",
+  "engines": {
+    "node": ">=26.15.1"
+  },
   "scripts": {
     "start": "node src/server.js",
     "dev": "nodemon src/server.js"
